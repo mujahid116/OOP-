@@ -22,7 +22,7 @@ public:
 
     // Setter and overridden print function
     void setHonour(const char* newFullname);
-    void print() const;
+    void print() const ;
 };
 
 #endif

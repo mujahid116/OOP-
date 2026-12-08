@@ -15,7 +15,7 @@ public:
     TitledName& operator=(const TitledName& other);
     ~TitledName();
     void setTitle(const char* newTitle);
-    void print() const;
+    void print() const ;
 };
 
 #endif

@@ -31,7 +31,8 @@ Name& Name::operator=(const Name& obj)
 }
 
 // 4. Print Function
-void Name::print()
+ void Name::print() const
 {
     cout << firstName << " "<< middleName << " "<< lastName;
 }
+

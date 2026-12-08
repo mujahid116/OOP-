@@ -1,3 +1,4 @@
+#include"Name.h"
 #include "TitledName.h"
 #include <iostream>
 #include <cstring>

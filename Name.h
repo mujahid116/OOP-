@@ -14,6 +14,8 @@ public:
     Name(string f,char m,string l);
     Name(const Name&obj);
     Name& operator=(const Name&obj);
-    void print();
+    virtual void print() const ;
+
+    virtual ~Name() {}
 };
  #endif

@@ -1,3 +1,5 @@
+#include"Name.h"
+#include"Titledname.h"
 #include "FullName.h"
 #include <iostream>
 #include <cstring>
@@ -68,9 +70,10 @@ void FullName::setHonour(const char* newFullname) {
 
 // Print function
 void FullName::print() const {
+     TitledName::print();
     if (fullname != nullptr) {
-        cout << fullname << " ";
+        cout <<" "<< fullname ;
     }
 
-    TitledName::print();
+    
 }
