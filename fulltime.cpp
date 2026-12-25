@@ -1,8 +1,10 @@
+
 class Fulltime:public Employee{
     private:
      double monthlysalary;
     public:
-     Fulltime(string id,string n,double salary):Employee(id,n){
+     Fulltime(string id,string n,double salary):Employee(id,n)
+     {
         monthlysalary=salary;
      }
     double calculatesalary() override{
